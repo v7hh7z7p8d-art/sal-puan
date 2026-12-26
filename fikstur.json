@@ -1,0 +1,902 @@
+[
+ {
+  "week": 17,
+  "m": {
+   "m1": {
+    "h": "Gaziantep FK",
+    "a": "Galatasaray",
+    "t": "2027-01-15T20:00:00+03:00"
+   },
+   "m2": {
+    "h": "Rizespor",
+    "a": "Gençlerbirliği",
+    "t": "2027-01-16T13:30:00+03:00"
+   },
+   "m3": {
+    "h": "Çorum FK",
+    "a": "Konyaspor",
+    "t": "2027-01-16T16:00:00+03:00"
+   },
+   "m4": {
+    "h": "Fenerbahçe",
+    "a": "Amedspor",
+    "t": "2027-01-16T19:00:00+03:00"
+   },
+   "m5": {
+    "h": "Kocaelispor",
+    "a": "Kasımpaşa",
+    "t": "2027-01-17T13:30:00+03:00"
+   },
+   "m6": {
+    "h": "Erzurumspor",
+    "a": "Trabzonspor",
+    "t": "2027-01-17T16:00:00+03:00"
+   },
+   "m7": {
+    "h": "Alanyaspor",
+    "a": "Başakşehir",
+    "t": "2027-01-17T16:00:00+03:00"
+   },
+   "m8": {
+    "h": "Göztepe",
+    "a": "Beşiktaş",
+    "t": "2027-01-17T19:00:00+03:00"
+   },
+   "m9": {
+    "h": "Eyüpspor",
+    "a": "Samsunspor",
+    "t": "2027-01-18T20:00:00+03:00"
+   }
+  }
+ },
+ {
+  "week": 18,
+  "m": {
+   "m1": {
+    "h": "Trabzonspor",
+    "a": "Kasımpaşa",
+    "t": "2027-01-22T20:00:00+03:00"
+   },
+   "m2": {
+    "h": "Kocaelispor",
+    "a": "Başakşehir",
+    "t": "2027-01-23T13:30:00+03:00"
+   },
+   "m3": {
+    "h": "Çorum FK",
+    "a": "Galatasaray",
+    "t": "2027-01-23T16:00:00+03:00"
+   },
+   "m4": {
+    "h": "Fenerbahçe",
+    "a": "Gençlerbirliği",
+    "t": "2027-01-23T19:00:00+03:00"
+   },
+   "m5": {
+    "h": "Erzurumspor",
+    "a": "Amedspor",
+    "t": "2027-01-24T13:30:00+03:00"
+   },
+   "m6": {
+    "h": "Alanyaspor",
+    "a": "Gaziantep FK",
+    "t": "2027-01-24T16:00:00+03:00"
+   },
+   "m7": {
+    "h": "Rizespor",
+    "a": "Konyaspor",
+    "t": "2027-01-24T16:00:00+03:00"
+   },
+   "m8": {
+    "h": "Eyüpspor",
+    "a": "Beşiktaş",
+    "t": "2027-01-24T19:00:00+03:00"
+   },
+   "m9": {
+    "h": "Göztepe",
+    "a": "Samsunspor",
+    "t": "2027-01-25T20:00:00+03:00"
+   }
+  }
+ },
+ {
+  "week": 19,
+  "m": {
+   "m1": {
+    "h": "Amedspor",
+    "a": "Kocaelispor",
+    "t": "2027-01-29T20:00:00+03:00"
+   },
+   "m2": {
+    "h": "Kasımpaşa",
+    "a": "Çorum FK",
+    "t": "2027-01-30T13:30:00+03:00"
+   },
+   "m3": {
+    "h": "Gençlerbirliği",
+    "a": "Göztepe",
+    "t": "2027-01-30T16:00:00+03:00"
+   },
+   "m4": {
+    "h": "Başakşehir",
+    "a": "Trabzonspor",
+    "t": "2027-01-30T19:00:00+03:00"
+   },
+   "m5": {
+    "h": "Gaziantep FK",
+    "a": "Eyüpspor",
+    "t": "2027-01-31T13:30:00+03:00"
+   },
+   "m6": {
+    "h": "Konyaspor",
+    "a": "Fenerbahçe",
+    "t": "2027-01-31T16:00:00+03:00"
+   },
+   "m7": {
+    "h": "Samsunspor",
+    "a": "Rizespor",
+    "t": "2027-01-31T16:00:00+03:00"
+   },
+   "m8": {
+    "h": "Galatasaray",
+    "a": "Erzurumspor",
+    "t": "2027-01-31T19:00:00+03:00"
+   },
+   "m9": {
+    "h": "Beşiktaş",
+    "a": "Alanyaspor",
+    "t": "2027-02-01T20:00:00+03:00"
+   }
+  }
+ },
+ {
+  "week": 20,
+  "m": {
+   "m1": {
+    "h": "Rizespor",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m2": {
+    "h": "Trabzonspor",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Kasımpaşa",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m4": {
+    "h": "Alanyaspor",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m5": {
+    "h": "Erzurumspor",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m6": {
+    "h": "Kocaelispor",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Göztepe",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m8": {
+    "h": "Çorum FK",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m9": {
+    "h": "Fenerbahçe",
+    "a": "Samsunspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 21,
+  "m": {
+   "m1": {
+    "h": "Gençlerbirliği",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Galatasaray",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m3": {
+    "h": "Alanyaspor",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Gaziantep FK",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m5": {
+    "h": "Beşiktaş",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m6": {
+    "h": "Samsunspor",
+    "a": "Kocaelispor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Konyaspor",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Amedspor",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m9": {
+    "h": "Eyüpspor",
+    "a": "Çorum FK",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 22,
+  "m": {
+   "m1": {
+    "h": "Göztepe",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Başakşehir",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Fenerbahçe",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m4": {
+    "h": "Erzurumspor",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m5": {
+    "h": "Çorum FK",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Trabzonspor",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Kasımpaşa",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m8": {
+    "h": "Kocaelispor",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m9": {
+    "h": "Rizespor",
+    "a": "Eyüpspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 23,
+  "m": {
+   "m1": {
+    "h": "Galatasaray",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Eyüpspor",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m3": {
+    "h": "Gençlerbirliği",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m4": {
+    "h": "Alanyaspor",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m5": {
+    "h": "Samsunspor",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Beşiktaş",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Konyaspor",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m8": {
+    "h": "Rizespor",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m9": {
+    "h": "Gaziantep FK",
+    "a": "Kocaelispor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 24,
+  "m": {
+   "m1": {
+    "h": "Erzurumspor",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Çorum FK",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m3": {
+    "h": "Fenerbahçe",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Kocaelispor",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m5": {
+    "h": "Trabzonspor",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Göztepe",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Amedspor",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m8": {
+    "h": "Kasımpaşa",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m9": {
+    "h": "Başakşehir",
+    "a": "Konyaspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 25,
+  "m": {
+   "m1": {
+    "h": "Galatasaray",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m2": {
+    "h": "Beşiktaş",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Alanyaspor",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m4": {
+    "h": "Eyüpspor",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m5": {
+    "h": "Rizespor",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m6": {
+    "h": "Gaziantep FK",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m7": {
+    "h": "Konyaspor",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Samsunspor",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m9": {
+    "h": "Göztepe",
+    "a": "Kocaelispor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 26,
+  "m": {
+   "m1": {
+    "h": "Çorum FK",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m2": {
+    "h": "Kocaelispor",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Erzurumspor",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m4": {
+    "h": "Trabzonspor",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m5": {
+    "h": "Başakşehir",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m6": {
+    "h": "Amedspor",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Kasımpaşa",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Fenerbahçe",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m9": {
+    "h": "Gençlerbirliği",
+    "a": "Konyaspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 27,
+  "m": {
+   "m1": {
+    "h": "Galatasaray",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Alanyaspor",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m3": {
+    "h": "Gaziantep FK",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Göztepe",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m5": {
+    "h": "Çorum FK",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Samsunspor",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m7": {
+    "h": "Eyüpspor",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Beşiktaş",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m9": {
+    "h": "Rizespor",
+    "a": "Kocaelispor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 28,
+  "m": {
+   "m1": {
+    "h": "Başakşehir",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m2": {
+    "h": "Trabzonspor",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Kasımpaşa",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m4": {
+    "h": "Erzurumspor",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m5": {
+    "h": "Konyaspor",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Gençlerbirliği",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m7": {
+    "h": "Kocaelispor",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Fenerbahçe",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m9": {
+    "h": "Amedspor",
+    "a": "Galatasaray",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 29,
+  "m": {
+   "m1": {
+    "h": "Samsunspor",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m2": {
+    "h": "Beşiktaş",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Gaziantep FK",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m4": {
+    "h": "Eyüpspor",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m5": {
+    "h": "Çorum FK",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m6": {
+    "h": "Göztepe",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Rizespor",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Alanyaspor",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m9": {
+    "h": "Fenerbahçe",
+    "a": "Kocaelispor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 30,
+  "m": {
+   "m1": {
+    "h": "Konyaspor",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Trabzonspor",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m3": {
+    "h": "Amedspor",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m4": {
+    "h": "Kocaelispor",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m5": {
+    "h": "Kasımpaşa",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Gençlerbirliği",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m7": {
+    "h": "Galatasaray",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m8": {
+    "h": "Erzurumspor",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m9": {
+    "h": "Başakşehir",
+    "a": "Eyüpspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 31,
+  "m": {
+   "m1": {
+    "h": "Eyüpspor",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m2": {
+    "h": "Gaziantep FK",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m3": {
+    "h": "Rizespor",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m4": {
+    "h": "Samsunspor",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m5": {
+    "h": "Çorum FK",
+    "a": "Trabzonspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Fenerbahçe",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m7": {
+    "h": "Kocaelispor",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Alanyaspor",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m9": {
+    "h": "Göztepe",
+    "a": "Kasımpaşa",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 32,
+  "m": {
+   "m1": {
+    "h": "Samsunspor",
+    "a": "Alanyaspor",
+    "t": ""
+   },
+   "m2": {
+    "h": "Konyaspor",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m3": {
+    "h": "Kasımpaşa",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Amedspor",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m5": {
+    "h": "Başakşehir",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Beşiktaş",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m7": {
+    "h": "Trabzonspor",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m8": {
+    "h": "Galatasaray",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m9": {
+    "h": "Gençlerbirliği",
+    "a": "Kocaelispor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 33,
+  "m": {
+   "m1": {
+    "h": "Çorum FK",
+    "a": "Gençlerbirliği",
+    "t": ""
+   },
+   "m2": {
+    "h": "Alanyaspor",
+    "a": "Galatasaray",
+    "t": ""
+   },
+   "m3": {
+    "h": "Eyüpspor",
+    "a": "Konyaspor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Rizespor",
+    "a": "Beşiktaş",
+    "t": ""
+   },
+   "m5": {
+    "h": "Gaziantep FK",
+    "a": "Samsunspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Erzurumspor",
+    "a": "Başakşehir",
+    "t": ""
+   },
+   "m7": {
+    "h": "Göztepe",
+    "a": "Amedspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Fenerbahçe",
+    "a": "Kasımpaşa",
+    "t": ""
+   },
+   "m9": {
+    "h": "Kocaelispor",
+    "a": "Trabzonspor",
+    "t": ""
+   }
+  }
+ },
+ {
+  "week": 34,
+  "m": {
+   "m1": {
+    "h": "Beşiktaş",
+    "a": "Göztepe",
+    "t": ""
+   },
+   "m2": {
+    "h": "Galatasaray",
+    "a": "Gaziantep FK",
+    "t": ""
+   },
+   "m3": {
+    "h": "Gençlerbirliği",
+    "a": "Rizespor",
+    "t": ""
+   },
+   "m4": {
+    "h": "Konyaspor",
+    "a": "Çorum FK",
+    "t": ""
+   },
+   "m5": {
+    "h": "Trabzonspor",
+    "a": "Erzurumspor",
+    "t": ""
+   },
+   "m6": {
+    "h": "Amedspor",
+    "a": "Fenerbahçe",
+    "t": ""
+   },
+   "m7": {
+    "h": "Samsunspor",
+    "a": "Eyüpspor",
+    "t": ""
+   },
+   "m8": {
+    "h": "Kasımpaşa",
+    "a": "Kocaelispor",
+    "t": ""
+   },
+   "m9": {
+    "h": "Başakşehir",
+    "a": "Alanyaspor",
+    "t": ""
+   }
+  }
+ }
+]
