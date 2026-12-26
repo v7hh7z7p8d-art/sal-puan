@@ -40,7 +40,19 @@
    "h": "Amedspor",
    "a": "Göztepe",
    "sc": "3-0",
+   "d": "2026-12-18"
+  },
+  "m8": {
+   "h": "Gençlerbirliği",
+   "a": "Çorum FK",
+   "sc": "2-1",
    "d": "2026-12-20"
+  },
+  "m9": {
+   "h": "Trabzonspor",
+   "a": "Kocaelispor",
+   "sc": "0-1",
+   "d": "2026-12-21"
   }
  }
 }
