@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Maç kaydını denetler ve stats.json'a ekler.  Kullanım: python3 ekle.py mac.json [--duzelt]"""
+"""Maç kaydını denetler ve ekler. 17. haftadan önceki maçlar gecmis.json, sonrakiler stats.json dosyasına yazılır.
+Kullanım: python3 ekle.py mac.json [--duzelt]   Durum: python3 ekle.py --durum"""
 import json,re,sys,time
 F=['min','g','a','y','r','og','ga','s','ps','pm']
+def durum():
+    S=json.load(open('gecmis.json',encoding='utf-8'));X=json.load(open('gecmis-atlanan.json',encoding='utf-8'));F=json.load(open('gecmis-fikstur.json',encoding='utf-8'))
+    for w in range(1,17):
+        k=[f'w{w}_m{i}' for i in range(1,10)];v=[x for x in k if x in S];a=[x for x in k if x in X and x not in S]
+        print(f'{w}. hafta: {len(v)} kayıtlı, {len(a)} atlanan, {9-len(v)-len(a)} eksik','' if str(w) in F else '(fikstür yok)')
 def main():
-    m=json.load(open(sys.argv[1],encoding='utf-8'));S=json.load(open('stats.json',encoding='utf-8'));C=json.load(open('oyuncular.json',encoding='utf-8'));e=[]
+    if '--durum' in sys.argv:return durum()
+    m=json.load(open(sys.argv[1],encoding='utf-8'));D='gecmis.json' if m['week']<17 else 'stats.json';S=json.load(open(D,encoding='utf-8'));C=json.load(open('oyuncular.json',encoding='utf-8'));e=[]
     key=f"w{m['week']}_{m['k']}"
     if not re.fullmatch(r'w\d+_m\d+',key):e.append('anahtar hatalı: '+key)
     if key in S and '--duzelt' not in sys.argv:e.append(key+' zaten kayıtlı')
@@ -35,6 +42,8 @@ def main():
                 if p['n'] not in K:print('UYARI listede yok:',t,p['n'])
     if any(p['c'] not in(H,A) for p in P):e.append('kulübü bu maçta olmayan oyuncu var')
     if e:print('KAYDEDİLMEDİ:');[print(' -',x) for x in e];sys.exit(1)
+    m['players']=[{k:v for k,v in p.items() if v or k in('n','c','p','min','ga')} for p in P] if D=='gecmis.json' else P
+    if D=='gecmis.json' and any(x['week']==m['week'] and {x['h'],x['a']}&{H,A} and k!=key for k,x in S.items()):print('KAYDEDİLMEDİ:\n - bu haftada bu takımlardan birinin başka maçı kayıtlı');sys.exit(1)
     m['at']=int(time.time()*1000);m['by']='claude';S[key]=m
-    open('stats.json','w',encoding='utf-8').write('{\n'+',\n'.join(json.dumps(k)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in S.items())+'\n}\n');print('EKLENDİ',key,m['sc'],len(P),'oyuncu')
+    open(D,'w',encoding='utf-8').write('{\n'+',\n'.join(json.dumps(k)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in S.items())+'\n}\n');print('EKLENDİ',key,m['sc'],len(P),'oyuncu')
 main()

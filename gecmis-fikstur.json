@@ -1,0 +1,46 @@
+{
+ "16": {
+  "m1": {
+   "h": "Konyaspor",
+   "a": "Eyüpspor",
+   "sc": "1-0",
+   "d": "2026-12-19"
+  },
+  "m2": {
+   "h": "Kasımpaşa",
+   "a": "Fenerbahçe",
+   "sc": "0-0",
+   "d": "2026-12-18"
+  },
+  "m3": {
+   "h": "Başakşehir",
+   "a": "Erzurumspor",
+   "sc": "1-1",
+   "d": "2026-12-19"
+  },
+  "m4": {
+   "h": "Galatasaray",
+   "a": "Alanyaspor",
+   "sc": "1-1",
+   "d": "2026-12-19"
+  },
+  "m5": {
+   "h": "Samsunspor",
+   "a": "Gaziantep FK",
+   "sc": "1-1",
+   "d": "2026-12-20"
+  },
+  "m6": {
+   "h": "Beşiktaş",
+   "a": "Rizespor",
+   "sc": "3-0",
+   "d": "2026-12-20"
+  },
+  "m7": {
+   "h": "Amedspor",
+   "a": "Göztepe",
+   "sc": "3-0",
+   "d": "2026-12-20"
+  }
+ }
+}
