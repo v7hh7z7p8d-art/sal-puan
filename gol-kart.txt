@@ -1,0 +1,135 @@
+1|GAL-ÇFK|2-2|Yunus Akgün y;Victor Osimhen g2|Alexandros Kyziridis g r;Jesus Ramirez g
+1|KAS-TRA|1-1|Andri Baldursson y;Adrian Benedyczak g p;Murtaza bin Yunus y|Noah Saviolo g
+1|KON-ÇYR|0-1|Chidozie Awaziem y|Qazim Laçi y g p;Adedire Mebude y;Ali Sowe y;Mithat Pala y
+1|GEN-FNB|2-1|Franco Tongya g;Oğulcan Ülgün g|Talisca g;Kerem Aktürkoğlu y
+1|GFK-ALA|1-1|Juninho Bacuna y;Deian Sorescu g;Serdar Dursun y;Victor Gidado y|Ruan g;Fidan Aliti y;Gaius Makouta y;Enes Keskin y
+1|İBF-KOC|2-0|Christopher Operi g;Abbasbek Feyzullayev y;Eldor Shomurodov g;Ömer Ali Şahiner y|Tayfur Bingöl y;Tanguy Zoukrou y
+1|BJK-EYÜ|1-0|Vaclav Cerny g;Leandro Trossard y;Tiago Djalo y|David Costa y r;Charles-Andre Raux Yao y
+1|AME-EFK|3-0|Dia Saba g2;Gökhan Gül g;Rayan Raveloson y|
+1|SAM-GÖZ|3-3|Marius Mouandilmadji g p;Emre Kılınç g;Toni Borevkovic y;Celil Yüksel g|Alex Matos g y;Juan y;Sinclair Armstrong g y;Allan Godoi y;Efkan Bekiroğlu g
+2|EFK-GAL|0-4|Neriman Ahundzade y|Roland Sallai g;Yunus Akgün g;Victor Osimhen g2
+2|ÇYR-SAM|0-2|Modibo Sagnan y|Logi Tomasson y;Joe Mendes g;Fatih Kaya g
+2|ÇFK-KAS|0-1|Ahmed Ildız y|Adrian Benedyczak g;Jakob Jessen y;Matei Ilie y;Ayberk Karapo y
+2|FNB-KON|4-2|Vedat Muriqi g;Mason Greenwood g2;Marco Asensio g|Ebrima Colley g;Deniz Türüç y g;Adil Demirbağ y;Enis Bardhi y
+2|EYÜ-GFK|0-1||Myenty Abena y;Deian Sorescu g;Juninho Bacuna r
+2|TRA-İBF|2-1|Mohamed Salah g2 y;Chibuike Nwaiwu y;Stefan Savic y|Eldor Shomurodov g p;Olivier Kemen y;Bertuğ Yıldırım y;Davie Selke y;Onur Ergün y
+2|ALA-BJK|1-0|Nuno Lima g|
+2|GÖZ-GEN|0-1|Alex Matos y|Dimitris Goutas y;Sekou Koita g;Cheikh Niasse y
+2|KOC-AME|2-0|Berkan Kutlu g;Matej Maglica g|Alban Lafont y;Lumbardh Dellova y
+3|GEN-EFK|1-1|Pedro Pereira y;Adama Traore g;Oğulcan Ülgün y;Ousmane Diabate y|Mustafa Yumlu y;Eren Tozlu g;Elisha Owusu y;Nihad Mujakic y
+3|KON-KOC|1-2|*Tanguy Zoukrou og;Enis Bardhi r;Rajmund Toth y|Mahamadou Susoho y;Dan Agyei y;Matej Maglica y;Massadio Haidara g;Metehan Altunbaş g
+3|GFK-ÇYR|1-2|Enver Kulasin y;*Zakaria Ariss og|Emrecan Bulut g;Ali Sowe g;Attila Mocsi y;Dal Varesanovic y
+3|GAL-GÖZ|3-2|Davinson Sanchez g;Gabriel Sara g;Victor Osimhen g p;Barış Alper Yılmaz y;Eren Elmalı y|Novatus Miroshi g;Andre Henrique y;Richard Akonnor y;Juan g
+3|EYÜ-ALA|2-1|Ahmed Abdullahi g;Chandrel Massanga y;Talha Ülvan y;Charles-Andre Raux Yao y;Zak Jules g|Arda Usluoğlu g;Ümit Akdağ y
+3|İBF-KAS|1-1|Jerome Opoku y;Olivier Kemen y;Eldor Shomurodov g;Hamza Güreler y|Claudio Winck y;Fousseni Diabate g
+3|SAM-FNB|0-2||Vedat Muriqi g;Oğuz Aydın g;Romelu Lukaku y
+3|AME-TRA|2-1|Yira Sor g;Samuel Ballet y;Umut Meraş y;Furkan Soyalp y;Ermal Krasniqi y;Gift Orban g y|Mohamed Salah g;Sidny Lopes Cabral y;Chibuike Nwaiwu y;Stefan Savic y
+3|BJK-ÇFK|6-2|Vaclav Cerny g;Orkun Kökçü y;Dusan Vlahovic g3 p y;İlhan Fakılı g;Michael Murillo g|Ylber Ramadani y;Gökhan Sazdağı y;Mohammed Diomande g;Jesus Ramirez y;Ermin Mahmic g
+4|İBF-GAL|2-3|Christopher Operi y;Eldor Shomurodov g p;*Davinson Sanchez og;Umut Bozok r;Saba Kharebashvili y|Victor Osimhen g;Roland Sallai y;Davinson Sanchez y;Lucas Torreira g;Rafael Leao y;Gabriel Sara g
+4|EFK-KON|1-0|Eren Tozlu g;Martin Rodriguez y|Rayyan Baniya y;Marko Jevtovic y;Jackson Muleka y;Adil Demirbağ y
+4|FNB-BJK|1-2|Milan Skriniar g y;Mason Greenwood y;Ederson y;Matteo Guendouzi y|Rıdvan Yılmaz g;Emirhan Topçu y;Dusan Vlahovic y g;Vaclav Cerny y
+4|ÇFK-EYÜ|3-0|Alexandros Kyziridis g;Andrei Borza g;Cengiz Ünder y;Ermin Mahmic g|David Costa y;Seyfettin Anıl Yaşar y
+4|KAS-AME|2-2|Güven Yalçın g y;Adrian Benedyczak g;Kerem Demirbay y;Ali Yavuz Kol y;Jesurun Rak-Sakyi y;Emirhan Boz y|Dia Saba y;Gift Orban g2;David Bates y
+4|TRA-GEN|5-0|Paul Onuachu g2;Mohamed Salah g p;Fabinho y;Ernest Muçi y g;Chibuike Nwaiwu y;Franculino g|Ousmane Diabate y
+4|KOC-SAM|1-0|Florian Aye g;Massadio Haidara y|
+4|GÖZ-GFK|2-4|Juan g2 p;Arda Okan Kurtulan y;Rhaldney y;Ogün Bayrak r;Sinclair Armstrong y|Halil Dervişoğlu g;Myenty Abena g;Kacper Kozlowski g2;Trivante Stewart y;Drissa Camara y
+4|ÇYR-ALA|0-1|Attila Mocsi y|*Zakaria Ariss og;Meschack Elia y
+5|BJK-EFK|3-0|Orkun Kökçü y;Emirhan Topçu g;Kassoum Ouattara y;Leandro Trossard g;Salih Özcan y;İlhan Fakılı g|
+5|EYÜ-ÇYR|0-2||Ali Sowe g;Modibo Sagnan y;Valentin Mihaila r;Attila Mocsi y;Mithat Pala y;Emrecan Bulut g
+5|SAM-ÇFK|1-5|Logi Tomasson g|Jesus Ramirez g2;Cengiz Ünder g2;Gökhan Sazdağı y;Alexandros Kyziridis g;Ylber Ramadani y;Andrei Borza y
+5|ALA-GÖZ|2-2|Paolo Fernandes g;Ianis Hagi y;Nuno Lima y;Gaius Makouta g|Juan y g p;Rhaldney g
+5|KON-TRA|1-0|Rajmund Toth g;Deniz Türüç y;Melih İbrahimoğlu y;Chidozie Awaziem y|Aral Şimşir y;Mustafa Eskihellaç y;Andre Onana y
+5|GEN-KAS|1-2|Ousmane Diabate g y;Thalisson y;Tiago Gouveia y|Elson Mendes y;Adrian Benedyczak g;Claudio Winck y;Güven Yalçın g y
+5|GAL-KOC|1-0|Deniz Gül y;Abdülkerim Bardakcı g y;Roland Sallai y|Anfernee Dijksteel y
+5|AME-İBF|5-0|*Emin Bayram og;Gift Orban g3;Ermal Krasniqi y;Mbaye Diagne g|Christopher Operi y;Umut Güneş y
+5|GFK-FNB|0-0|Ulrich Meleke y;Arda Kızıldağ y;Myenty Abena y;Sontje Hansen y|İrfan Can Kahveci y;Vedat Muriqi y;Oğuz Aydın y
+6|ÇFK-ALA|1-2|Cengiz Ünder y;Serdar Saatçı y;Andrei Borza y;Ahmed Ildız y;Jesus Ramirez g;Çağlar Söyüncü y|Gaius Makouta g;Arda Usluoğlu g
+6|GÖZ-ÇYR|2-2|Arda Okan Kurtulan g y;Alex Matos y;Rhaldney y;Bekir Turaç Böke y;Taha Altıkardeş y;Efkan Bekiroğlu g p|Ibrahim Olawoyin g;Iustin Doicaru g;Zakaria Ariss y
+6|KOC-GFK|2-0|Berkan Kutlu g;Gonçalo Sousa y;Dan Agyei g|Halil Dervişoğlu y;Kacper Kozlowski y
+6|EFK-SAM|1-0|Miguel Cardoso y g;Elisha Owusu y;Brandon Baiye y|Samed Onur y;Emre Kılınç y
+6|AME-BJK|3-2|Gift Orban g;Dia Saba g;Mohamed Khalil y;Ermal Krasniqi y;Samuel Ballet y;Furkan Soyalp g;Lumbardh Dellova y;Amadou Cissé y r;Mehmet Yeşil y;Rayan Raveloson y;Alban Lafont y|İlhan Fakılı y;Michael Murillo y;Dusan Vlahovic g;Emmanuel Agbadou y;Emirhan Topçu y;Orkun Kökçü g p y
+6|KAS-KON|0-0|Matei Ilie y;Claudio Winck y;Ayberk Karapo y|Adil Demirbağ y;Marko Jevtovic y;Rayyan Baniya y;Melih İbrahimoğlu y
+6|TRA-GAL|4-0|Mohamed Salah g3 y;Noah Saviolo g;Ernest Muçi y;Stefan Savic y;Andre Onana y|Lesley Ugochukwu r;Leroy Sane y
+6|FNB-EYÜ|8-0|Mason Greenwood g2 p;Vedat Muriqi g4;Matteo Guendouzi g;İrfan Can Kahveci g;Romelu Lukaku y|Seyfettin Anıl Yaşar y
+6|İBF-GEN|4-0|Andreas Skov Olsen g;Umut Güneş y;Eldor Shomurodov g2;Davie Selke g p;Olivier Kemen y|Abdurrahim Dursun y
+7|BJK-KOC|2-1|Orkun Kökçü g;Dusan Vlahovic g p;Leandro Trossard y|Show g;Tayfur Bingöl y;Serhat Öztaşdelen y
+7|GEN-AME|2-2|Thalisson y g;İrfan Can Eğribayat y;Rafael Luis g;Metehan Baltacı y;Fıratcan Üzüm y|Dia Saba g p y;Umut Meraş y;Lumbardh Dellova y;Samuel Ballet g;Alban Lafont y
+7|EYÜ-GÖZ|0-4|Ahmed Abdullahi r;Seyfettin Anıl Yaşar y;Konrad Michalak y|Juan g p y;Alexis Antunes y;Andre Henrique g3
+7|GAL-KAS|3-1|Rafael Leao y;Davinson Sanchez y;Abdülkerim Bardakcı g;Lucas Torreira r;Barış Alper Yılmaz g;Mario Lemina g|Elson Mendes y;Kerem Demirbay y;Ali Yavuz Kol y;Andri Baldursson y;Jesurun Rak-Sakyi g
+7|KON-İBF|0-0||
+7|ALA-EFK|0-0|Meschack Elia y;Florent Hadergjonaj y;Arda Usluoğlu y|Eren Tozlu y;Orhan Ovacıklı y;Amar Gerxhaliu y
+7|GFK-ÇFK|0-3|Myenty Abena y;Sontje Hansen y|Cengiz Ünder g;Mohammed Diomande y;Alexandros Kyziridis g y;Markus Karlsbakk g;Youssoufa Moukoko y
+7|ÇYR-FNB|0-3||Marco Asensio g;İrfan Can Kahveci g;Oğuz Aydın g
+7|SAM-TRA|0-3|Logi Tomasson y;Elliot Watt y|Ernest Muçi g;Chibuike Nwaiwu g;Franculino g;Melih Kabasakal r
+8|KAS-SAM|4-1|Claudio Winck g;Adem Arus g2;Adrian Benedyczak g;Elson Mendes y|Tanguy Coulibaly g;Afonso Sousa y;Elliot Watt y
+8|TRA-BJK|2-0|Ozan Tufan g;Fabinho y;Mohamed Salah g|Fabio Miretti y;Emirhan Topçu y;İlhan Fakılı y;Kassoum Ouattara y
+8|EFK-EYÜ|2-0|Miguel Cardoso g;Eren Tozlu g|Zak Jules y
+8|GEN-GAL|0-1||Deniz Gül g;Victor Osimhen y
+8|AME-KON|1-0|Furkan Soyalp y;Mbaye Diagne g|Melih İbrahimoğlu y;Deniz Türüç y;Arthur Masuaku y
+8|ÇFK-ÇYR|2-1|Berat Özdemir y;Cengiz Ünder g;Youssoufa Moukoko g;Gökhan Sazdağı y;Arda Hilmi Şengül y|Zakaria Ariss y;Qazim Laçi g;Modibo Sagnan y;Mithat Pala y
+8|KOC-GÖZ|1-2|Mahamadou Susoho y;Berkan Kutlu g p;Emir Ortakaya y|*Show og;Andre Henrique y;Novatus Miroshi g y
+8|FNB-ALA|3-0|Romelu Lukaku g;Kerem Aktürkoğlu g;Oğuz Aydın y;Vedat Muriqi g|
+8|İBF-GFK|2-1|Eldor Shomurodov g;Saba Kharebashvili y;Jakub Kaluzinski y;Ousseynou Ba y;Umut Güneş y g|Drissa Camara y;Serdar Dursun g y;Deian Sorescu y;Kacper Kozlowski y
+9|SAM-AME|1-2|Logi Tomasson g;Afonso Sousa y r;Bilal Bayazıt y;Yunus Emre Çift y;Elayis Tavsan y|Dia Saba y g;Furkan Soyalp y;Lumbardh Dellova y;Mbaye Diagne y r;Gift Orban g
+9|EYÜ-KAS|0-1||Kerem Demirbay y;Adrian Benedyczak g;Ali Yavuz Kol y
+9|BJK-İBF|2-0|Leandro Trossard y;Hyeon-gyu Oh g;Junior Olaitan g|Ousseynou Ba y;Michal Karbownik y
+9|GFK-EFK|1-3|Myenty Abena y;Kerim Çalhanoğlu g;Kacper Kozlowski y|Miguel Cardoso g;Amar Gerxhaliu g;Guram Giorbelidze g
+9|GÖZ-ÇFK|2-0|Alexis Antunes g;Tino Anjorin y;Juan g|Çağlar Söyüncü y
+9|KON-GEN|2-0|Chidozie Awaziem g2;Jackson Muleka y|Ousmane Diabate y;Fıratcan Üzüm y;Adama Traore y
+9|GAL-FNB|2-1|Davinson Sanchez y;Victor Osimhen g2;Rafael Leao y;Roland Sallai y;Abdülkerim Bardakcı r|İrfan Can Kahveci y g;Milan Skriniar y;N'Golo Kante y;Nelson Semedo y;Kerem Aktürkoğlu y;Archie Brown r
+9|ÇYR-TRA|3-4|Gennaro Borrelli g2 y;Zakaria Ariss y;Qazim Laçi g|Fabinho y;Melih Kabasakal g y;Aral Şimşir g;Franculino g2
+9|ALA-KOC|1-2|Ruan g;Fatih Aksoy y;Fidan Aliti y;İzzet Çelik y|Berkan Kutlu g y;Makana Baku g;Emir Ortakaya y;Onur Öztonga y;Show y
+10|GEN-ALA|5-0|Oğulcan Ülgün g;Pedro Mendes y g;Franco Tongya g;Tiago Gouveia g2|Bedirhan Özyurt y;Maestro y;Omar Ben Ali y
+10|İBF-SAM|5-2|Eldor Shomurodov g;Andreas Skov Olsen g;Emin Bayram g;Ousseynou Ba g;Abbasbek Feyzullayev g|Antoine Sekongo y;Tanguy Coulibaly g;Elayis Tavsan g;Strahinja Erakovic y
+10|KAS-BJK|2-2|Claudio Winck g;Adem Arus y;Marcus Rafferty g|Leandro Trossard g;Dusan Vlahovic g;Tiago Djalo y
+10|AME-EYÜ|5-1|Ermal Krasniqi g;Gift Orban g;Samuel Ballet g3 p r|Jawad El Yamiq y;Ahmed Abdullahi g
+10|KON-GAL|0-4|Deniz Türüç y;Marko Jevtovic y|Victor Osimhen g;Yunus Akgün g;Gabriel Sara y;Aleksey Batrakov g;Rafael Leao g p
+10|EFK-ÇFK|1-3|Eren Tozlu y;Guram Giorbelidze y;Ibrahim Diabate g|Çağlar Söyüncü g;Gökhan Sazdağı y;Jesus Ramirez g2
+10|KOC-ÇYR|0-0|Mahamadou Susoho y;Uğur Kaan Yıldız y;Show y;Emir Ortakaya y|Gennaro Borrelli y;Modibo Sagnan y;Valentin Mihaila y
+10|TRA-GFK|2-0|Stefan Savic g;Ernest Muçi g|Juninho Bacuna y
+10|FNB-GÖZ|1-2|N'Golo Kante y;Nelson Semedo y;Matteo Guendouzi g|Alexis Antunes y;Richard Akonnor y;Sinclair Armstrong g;Andre Henrique g;Taha Altıkardeş y;Efkan Bekiroğlu y
+11|GAL-AME|4-3|Rafael Leao g;*Alban Lafont og;Aleksey Batrakov g;Barış Alper Yılmaz g|Rayan Raveloson y;Gift Orban y g;Dia Saba g;David Bates y;Yira Sor g
+11|GFK-KAS|0-2|Deian Sorescu y|Haris Hajradinovic g;Adrian Benedyczak g p;Elson Mendes y;Ayberk Karapo y
+11|GÖZ-İBF|1-2|Juan g;Alexis Antunes y;Malcom Bokele y|Davie Selke g;Ousseynou Ba y;Edin Visca g;Deniz Dilmen y
+11|ÇYR-EFK|2-1|Ali Sowe g2|Ibrahim Diabate g;Miguel Cardoso y;Gyrano Kerk y;Mustafa Yumlu y
+11|BJK-GEN|3-0|Wilfred Ndidi y;Dusan Vlahovic g2;Michael Murillo y;Orkun Kökçü y;Ernest Poku g|Metehan Baltacı y r;Ousmane Diabate y
+11|SAM-KON|1-0|Samed Onur y;Antoine Sekongo g;Elayis Tavsan y;Joe Mendes y|Arthur Masuaku y;Enis Destan y
+11|ÇFK-FNB|0-5|Mohammed Diomande y|Mason Greenwood g2;İrfan Can Kahveci g2;Nelson Semedo y;Oğuz Aydın g
+11|ALA-TRA|0-2|Fidan Aliti y|Wagner Pina g;Mohamed Salah g;Chibuike Nwaiwu y
+11|EYÜ-KOC|0-2|Zak Jules y|Dan Agyei g y;Berkan Kutlu g;Tayfur Bingöl y;Rigoberto Rivas y
+12|GAL-SAM|2-1|Lucas Torreira g;Barış Alper Yılmaz y;Yunus Akgün g;Mario Lemina y|Joe Mendes y;Mohamed Bayo g
+12|KOC-FNB|2-2|Makana Baku y;Berkan Kutlu g p;Matej Maglica g;Tobias Fjeld Gulliksen y;Serhat Öztaşdelen y;Metehan Altunbaş y|Milan Skriniar g y;Matteo Guendouzi y;Levent Mercan y;Ederson y;Kojo Peprah Oppong y;Mason Greenwood g y
+12|KON-BJK|2-4|Jean-Luc Dompe g;Deniz Türüç y;Enis Destan g|Dusan Vlahovic g2;Leandro Trossard g;Salih Özcan y;Fabio Miretti y;Michael Murillo y;Vaclav Cerny g
+12|TRA-EYÜ|1-0|Ozan Tufan g|Ahmed Abdullahi y;Yusuf Barası y
+12|İBF-ÇFK|4-2|Eldor Shomurodov g;Bertuğ Yıldırım g3|Jesus Ramirez g;Ermin Mahmic g y;Emircan Gürlük y;Mohammed Diomande y
+12|AME-ÇYR|0-2|Umut Meraş y;Mehmet Yeşil y|Ali Sowe g2;Zafer Görgen y;Ahmed Kutucu y;Adedire Mebude y;Ibrahim Olawoyin y;Emrecan Bulut y
+12|EFK-GÖZ|0-1|Gyrano Kerk y;Miguel Cardoso y|Arda Okan Kurtulan y;Efkan Bekiroğlu g
+12|KAS-ALA|2-1|Adrian Benedyczak g2 p y;Andri Baldursson y;Haris Hajradinovic y;Ayberk Karapo y;Adem Arus y|Nuno Lima y;Fidan Aliti y;Yusuf Özdemir y;Florent Hadergjonaj g p
+12|GEN-GFK|1-0|Adama Traore g;Arda Çağan Çelik y|Ulrich Meleke y;Drissa Camara y
+13|ALA-KON|1-2|Ianis Hagi g|Jackson Muleka g;Mostafa Mohamed g p
+13|ÇYR-KAS|3-2|Qazim Laçi g;Emrecan Bulut g;Gennaro Borrelli g|Claudio Winck g;Elson Mendes g
+13|SAM-GEN|3-1|Mohamed Bayo g;Tanguy Coulibaly g2|Pedro Mendes g
+13|GFK-AME|1-2|Serdar Dursun g|Gift Orban g2
+13|ÇFK-KOC|0-1||Dan Agyei g p
+13|EYÜ-İBF|1-5|Yusuf Barası g|Bertuğ Yıldırım g;Andreas Skov Olsen g;Onur Bulut g;Umut Bozok g;Edin Visca g
+13|FNB-EFK|3-0|Oğuz Aydın g;Milan Skriniar g;Mason Greenwood g|
+13|GÖZ-TRA|0-1||Ernest Muçi g
+13|BJK-GAL|1-1|Dusan Vlahovic g|Barış Alper Yılmaz g
+14|GAL-ÇYR|3-2|Barış Alper Yılmaz g2 p;Deniz Gül g|Emrecan Bulut g;Gennaro Borrelli g
+14|KON-GFK|2-0|Jackson Muleka g;Emir Bars g|
+14|AME-ALA|1-1|Samuel Ballet g|Ianis Hagi g
+14|İBF-FNB|2-2|*Milan Skriniar og;Davie Selke g|Mason Greenwood g;Dorgeles Nene g
+14|EFK-KOC|2-2|Eren Tozlu g p;Amar Gerxhaliu g|Florian Aye g;Metehan Altunbaş g
+14|GEN-EYÜ|0-0||
+14|BJK-SAM|6-2|Dusan Vlahovic g;Fabio Miretti g3;Hyeon-gyu Oh g2|Mohamed Bayo g2;Joe Mendes r
+14|TRA-ÇFK|3-0|Mohamed Salah g;Ali Habeşoğlu g;Paul Onuachu g|
+14|KAS-GÖZ|1-1|Thiemoko Diarra g|Andre Henrique g
+15|ÇFK-AME|0-4|Jesus Ramirez r|*Çağlar Söyüncü og;Gift Orban g2;Samuel Ballet g
+15|EFK-KAS|0-1|Mustafa Yumlu r|Haris Hajradinovic g
+15|ALA-SAM|1-2|Gaius Makouta g|Antoine Sekongo g;Mohamed Bayo g
+15|EYÜ-GAL|0-4||Aleksey Batrakov g;Eren Elmalı g;Gabriel Sara g;Renato Nhaga g
+15|KOC-GEN|2-1|Makana Baku g;Florian Aye g|Franco Tongya g p
+15|ÇYR-İBF|2-0|Tayyib Talha Sanuç g;Gennaro Borrelli g|
+15|GÖZ-KON|3-1|Juan g2;Andre Henrique g|Marko Jevtovic g;Arif Boşluk r
+15|FNB-TRA|3-1|Milan Skriniar g;Vedat Muriqi g;Mason Greenwood g|Mohamed Salah g
+15|GFK-BJK|1-3|Sontje Hansen g|Hyeon-gyu Oh g2;Dusan Vlahovic g
