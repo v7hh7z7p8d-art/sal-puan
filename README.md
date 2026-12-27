@@ -6,3 +6,4 @@ Social Animals League sitesi için maç istatistikleri. Site `stats.json` dosyas
 - `fikstur.json`: maç programı, Türkiye saati
 - `oyuncular.json`: kulüplerin oyuncu adları
 - `ekle.py`: maç kaydını denetleyip ekler
+- `toplu.py`: bir haftayı kısa metinden ekler; `GECMIS.md`: 1-16. haftaları işleme rehberi
