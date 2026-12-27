@@ -1,4 +1,116 @@
 {
+ "1": {
+  "m1": {
+   "h": "Galatasaray",
+   "a": "Çorum FK",
+   "sc": "2-2",
+   "d": "2026-08-14"
+  },
+  "m2": {
+   "h": "Kasımpaşa",
+   "a": "Trabzonspor",
+   "sc": "1-1",
+   "d": "2026-08-15"
+  },
+  "m3": {
+   "h": "Konyaspor",
+   "a": "Rizespor",
+   "sc": "0-1",
+   "d": "2026-08-15"
+  },
+  "m4": {
+   "h": "Gaziantep FK",
+   "a": "Alanyaspor",
+   "sc": "1-1",
+   "d": "2026-08-15"
+  },
+  "m5": {
+   "h": "Gençlerbirliği",
+   "a": "Fenerbahçe",
+   "sc": "2-1",
+   "d": "2026-08-15"
+  },
+  "m6": {
+   "h": "Başakşehir",
+   "a": "Kocaelispor",
+   "sc": "2-0",
+   "d": "2026-08-16"
+  },
+  "m7": {
+   "h": "Amedspor",
+   "a": "Erzurumspor",
+   "sc": "3-0",
+   "d": "2026-08-16"
+  },
+  "m8": {
+   "h": "Beşiktaş",
+   "a": "Eyüpspor",
+   "sc": "1-0",
+   "d": "2026-08-16"
+  },
+  "m9": {
+   "h": "Samsunspor",
+   "a": "Göztepe",
+   "sc": "3-3",
+   "d": "2026-08-17"
+  }
+ },
+ "2": {
+  "m1": {
+   "h": "Erzurumspor",
+   "a": "Galatasaray",
+   "sc": "0-4",
+   "d": "2026-08-21"
+  },
+  "m2": {
+   "h": "Çorum FK",
+   "a": "Kasımpaşa",
+   "sc": "0-1",
+   "d": "2026-08-22"
+  },
+  "m3": {
+   "h": "Rizespor",
+   "a": "Samsunspor",
+   "sc": "0-2",
+   "d": "2026-08-22"
+  },
+  "m4": {
+   "h": "Fenerbahçe",
+   "a": "Konyaspor",
+   "sc": "4-2",
+   "d": "2026-08-22"
+  },
+  "m5": {
+   "h": "Eyüpspor",
+   "a": "Gaziantep FK",
+   "sc": "0-1",
+   "d": "2026-08-23"
+  },
+  "m6": {
+   "h": "Trabzonspor",
+   "a": "Başakşehir",
+   "sc": "2-1",
+   "d": "2026-08-23"
+  },
+  "m7": {
+   "h": "Alanyaspor",
+   "a": "Beşiktaş",
+   "sc": "1-0",
+   "d": "2026-08-23"
+  },
+  "m8": {
+   "h": "Göztepe",
+   "a": "Gençlerbirliği",
+   "sc": "0-1",
+   "d": "2026-08-23"
+  },
+  "m9": {
+   "h": "Kocaelispor",
+   "a": "Amedspor",
+   "sc": "2-0",
+   "d": "2026-08-24"
+  }
+ },
  "3": {
   "m5": {
    "h": "Eyüpspor",
