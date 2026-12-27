@@ -167,6 +167,48 @@
    "a": "Amedspor",
    "sc": "4-3",
    "d": "2026-11-07"
+  },
+  "m2": {
+   "h": "Gaziantep FK",
+   "a": "Kasımpaşa",
+   "sc": "0-2",
+   "d": "2026-11-06"
+  },
+  "m3": {
+   "h": "Göztepe",
+   "a": "Başakşehir",
+   "sc": "1-2",
+   "d": "2026-11-07"
+  },
+  "m4": {
+   "h": "Rizespor",
+   "a": "Erzurumspor",
+   "sc": "2-1",
+   "d": "2026-11-08"
+  },
+  "m5": {
+   "h": "Beşiktaş",
+   "a": "Gençlerbirliği",
+   "sc": "3-0",
+   "d": "2026-11-08"
+  },
+  "m7": {
+   "h": "Çorum FK",
+   "a": "Fenerbahçe",
+   "sc": "0-5",
+   "d": "2026-11-08"
+  },
+  "m8": {
+   "h": "Alanyaspor",
+   "a": "Trabzonspor",
+   "sc": "0-2",
+   "d": "2026-11-08"
+  },
+  "m9": {
+   "h": "Eyüpspor",
+   "a": "Kocaelispor",
+   "sc": "0-2",
+   "d": "2026-11-07"
   }
  },
  "12": {
