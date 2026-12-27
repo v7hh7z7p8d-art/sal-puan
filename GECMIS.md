@@ -28,3 +28,9 @@ Maçkolik, Fotomaç, sporkolik ve tfffantezilig.com KULLANILMAZ. Bir sayfanın k
 - Kaçan penaltı `pm=1`; kaleci kurtardıysa ona `ps=1`. Kurtarıldığı yazmıyorsa yalnız `pm`.
 - Kırmızı kartta (ikinci sarı dahil) `r=1`, sarı yazma; çıkış dakikası kartın dakikası.
 - Kaynaklar çelişirse en çok bir web aramasıyla bak. Çözülmezse maçı atla. Denetimi geçmek için bilgi uydurma.
+
+## Maç günü (17. hafta ve sonrası)
+1. `git pull`, sonra `python3 macgunu.py`: işlenecek maçları ve sonraki uyandırma saatlerini yazar.
+2. Hafta listelerini aç (hafta=N), yalnız işlenecek maçların Akşam ve spor.com.tr sayfalarını oku. Skor "maç sonucu" değilse ya da kurtarış/süre yoksa maç hazır değildir, 30 dakika sonra yeniden dene (en çok 3 kez).
+3. Haftanın metnini yaz (`MAC 17|m1|...`), `python3 toplu.py dosya`, commit, push. Kayıt stats.json dosyasına gider, site puanı kendisi hesaplar.
+4. Deneme (kaydetmez): `python3 macgunu.py --dene w16_m6 dosya`.

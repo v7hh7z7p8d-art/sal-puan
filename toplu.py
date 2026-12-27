@@ -21,7 +21,7 @@ def yaz(m):
         for n,p,i,o,e in oy(s):P.append(dict(n=n,c=c,p=p,min=max(1,o-i),ga=sum(t>i and (t<=o or o==90) for t in con),**e))
     json.dump(dict(week=int(w),k=k,h=h,a=a,sc=sc,src=m['KAYNAK'].split('|'),players=P),open('/tmp/mac.json','w'),ensure_ascii=False)
     r=subprocess.run([sys.executable,'ekle.py','/tmp/mac.json']+(['--duzelt'] if '--duzelt' in sys.argv else []),capture_output=True,text=True);print(f'w{w}_{k}',h,a,'\n',r.stdout.strip(),r.stderr.strip()[-300:])
-    if r.returncode==0:
+    if r.returncode==0 and int(w)<17:
         j=json.load(open('gecmis-fikstur.json',encoding='utf-8'));j.setdefault(w,{})[k]=dict(h=h,a=a,sc=sc,d=d);json.dump(dict(sorted(j.items(),key=lambda x:int(x[0]))),open('gecmis-fikstur.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 m={}
 for l in open(sys.argv[1],encoding='utf-8').read().splitlines()+['MAC']:
