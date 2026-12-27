@@ -44,7 +44,7 @@ def main():
         G={H:int(sc[1]),A:int(sc[2])}
         for t,o in((H,A),(A,H)):
             T=[p for p in P if p['c']==t];O=[p for p in P if p['c']==o];red=sum(p['r'] for p in T);tot=sum(p['min'] for p in T)
-            if not 11<=len(T)<=16:e.append(f'{t}: {len(T)} oyuncu')
+            if not 11<=len(T)<=17:e.append(f'{t}: {len(T)} oyuncu')
             if sum(p['g'] for p in T)+sum(p['og'] for p in O)!=G[t]:e.append(f'{t}: gol toplamı skora uymuyor')
             if sum(p['a'] for p in T)>G[t]:e.append(f'{t}: asist golden fazla')
             if sum(p['p']=='GK' for p in T)<1:e.append(f'{t}: kaleci yok')
