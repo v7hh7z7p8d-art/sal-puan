@@ -64,7 +64,7 @@
 8|KAS-SAM|4-1|Claudio Winck g;Adem Arus g2;Adrian Benedyczak g;Elson Mendes y|Tanguy Coulibaly g;Afonso Sousa y;Elliot Watt y
 8|TRA-BJK|2-0|Ozan Tufan g;Fabinho y;Mohamed Salah g|Fabio Miretti y;Emirhan Topçu y;İlhan Fakılı y;Kassoum Ouattara y
 8|EFK-EYÜ|2-0|Miguel Cardoso g;Eren Tozlu g|Zak Jules y
-8|GEN-GAL|0-1||Deniz Gül g;Victor Osimhen y
+8|GEN-GAL|0-1|*İrfan Can Eğribayat og|Victor Osimhen y
 8|AME-KON|1-0|Furkan Soyalp y;Mbaye Diagne g|Melih İbrahimoğlu y;Deniz Türüç y;Arthur Masuaku y
 8|ÇFK-ÇYR|2-1|Berat Özdemir y;Cengiz Ünder g;Youssoufa Moukoko g;Gökhan Sazdağı y;Arda Hilmi Şengül y|Zakaria Ariss y;Qazim Laçi g;Modibo Sagnan y;Mithat Pala y
 8|KOC-GÖZ|1-2|Mahamadou Susoho y;Berkan Kutlu g p;Emir Ortakaya y|*Show og;Andre Henrique y;Novatus Miroshi g y
