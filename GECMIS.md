@@ -9,7 +9,11 @@ Durum: `python3 ekle.py --durum`. 8, 15 ve 16. haftalar tam; TFF ekranıyla kar�
 4. spor.com.tr maç sayfası: goller ve asistler, kartlar, değişiklik dakikaları, kaçan penaltı, takım kurtarışı
 5. `gol-kart.txt`: 1-12. haftaların gol ve kartları (13-15'te yalnız gol ve kırmızı). `g2` iki gol, `p` penaltı, `*Ad og` kendi kalesine. Karşılaştırma için.
 
-Maçkolik, Fotomaç, sporkolik ve tfffantezilig.com KULLANILMAZ (kuralları izin vermiyor). Bir sayfanın kayıtlı kopyası maç öncesine aitse yalnız diğeri ve gol-kart.txt yeterli; ikinci kaynak olarak https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig yaz (o maçın golleri gol-kart.txt ile tutuyorsa).
+Kaynak yalnız `ekle.py` içindeki GUVENILIR listesinden olur (AA, TRT, beIN, İHA, DHA, NTV, Hürriyet, Milliyet, Sabah, A Spor, CNN Türk, Habertürk, Cumhuriyet, Fanatik, Sporx, Akşam, spor.com.tr). Her maçta iki farklı yayın şart. Listeyi genişletme. Wikipedia, canligaste, yorumla, haberler.com, blog ve yerel siteler kaynak sayılmaz.
+Maçkolik, Fotomaç, sporkolik ve tfffantezilig.com KULLANILMAZ. Bir sayfanın kayıtlı kopyası maç öncesine aitse ikinci kaynağı listedeki bir yayının maç sonu haberinden bul (en çok bir arama). Bulunmazsa maçı atla.
+
+## Kaynağı zayıf kayıtlar
+`python3 ekle.py --kaynak` bunları listeler. O maçları iki güvenilir yayından baştan oku, `toplu.py dosya --duzelt` ile üzerine yaz. Eski kayıtla farkları (oyuncu, süre, asist, kart, kurtarış) özetle bildir. Doğrulanamayan maçta eski kayda dokunma, adını bildir.
 
 ## WebFetch soruları
 - Akşam: "First give the score block: all goals with minute and scorer (own goal/penalty marks if any), and team stats shots on target. Then for BOTH teams list, in page order, every player with a minutes value as: number | name | minutes | goals | assists | shots on target. Mark the first 11 rows (starters). Skip players with no minutes. Do not omit anyone, no commentary."

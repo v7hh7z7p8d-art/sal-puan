@@ -1,14 +1,25 @@
 #!/usr/bin/env python3
 """Maç kaydını denetler ve ekler. 17. haftadan önceki maçlar gecmis.json, sonrakiler stats.json dosyasına yazılır.
-Kullanım: python3 ekle.py mac.json [--duzelt]   Durum: python3 ekle.py --durum"""
+Kullanım: python3 ekle.py mac.json [--duzelt]   Durum: python3 ekle.py --durum   Kaynağı zayıf maçlar: python3 ekle.py --kaynak"""
 import json,re,sys,time
+from urllib.parse import urlparse
+# Yalnız bu yayınlar kaynak sayılır; her maçta en az iki FARKLI yayın gerekir.
+GUVENILIR={'aa.com.tr','trthaber.com','trtspor.com.tr','beinsports.com.tr','iha.com.tr','dha.com.tr','ntv.com.tr','ntvspor.net','hurriyet.com.tr','milliyet.com.tr','sabah.com.tr','aspor.com.tr','cnnturk.com','haberturk.com','cumhuriyet.com.tr','fanatik.com.tr','sporx.com','aksam.com.tr','spor.com.tr'}
+def site(u):
+    h=(urlparse(u).hostname or '').lower();return next((d for d in GUVENILIR if h==d or h.endswith('.'+d)),None)
+def iyi(m):return len({site(u) for u in m.get('src',[])}-{None})>=2
 F=['min','g','a','y','r','og','ga','s','ps','pm']
 def durum():
     S=json.load(open('gecmis.json',encoding='utf-8'));X=json.load(open('gecmis-atlanan.json',encoding='utf-8'));F=json.load(open('gecmis-fikstur.json',encoding='utf-8'))
     for w in range(1,17):
         k=[f'w{w}_m{i}' for i in range(1,10)];v=[x for x in k if x in S];a=[x for x in k if x in X and x not in S]
         print(f'{w}. hafta: {len(v)} kayıtlı, {len(a)} atlanan, {9-len(v)-len(a)} eksik','' if str(w) in F else '(fikstür yok)')
+def kaynak():
+    for f in('gecmis.json','stats.json'):
+        for k,m in json.load(open(f,encoding='utf-8')).items():
+            if not(f=='stats.json' and m['week']<17) and not iyi(m):print(k,m['h'],m['sc'],m['a'])
 def main():
+    if '--kaynak' in sys.argv:return kaynak()
     if '--durum' in sys.argv:return durum()
     m=json.load(open(sys.argv[1],encoding='utf-8'));D='gecmis.json' if m['week']<17 else 'stats.json';S=json.load(open(D,encoding='utf-8'));C=json.load(open('oyuncular.json',encoding='utf-8'));e=[]
     key=f"w{m['week']}_{m['k']}"
@@ -18,6 +29,9 @@ def main():
     if H not in C or A not in C:e.append('kulüp adı fikstürdekiyle aynı değil')
     if not sc:e.append('skor "1-0" biçiminde olmalı')
     if len(m.get('src',[]))<2 or any(not u.startswith('https://') for u in m.get('src',[])):e.append('en az iki https kaynak gerekli')
+    k0=[u for u in m.get('src',[]) if not site(u)]
+    if k0:e.append('güvenilir listede olmayan kaynak: '+', '.join(k0))
+    elif not iyi(m):e.append('iki farklı güvenilir yayın gerekli')
     P=m['players']
     for p in P:
         for f in F:
